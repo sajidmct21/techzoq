@@ -1,0 +1,102 @@
+Assignment 2: JavaScript Fundamentals 
+Objective:
+This assignment is designed to strengthen your understanding of JavaScript fundamentals including variables, arrays, objects, and loops. You will build a small data-driven system similar to real-world applications.
+
+
+Create a file:
+script.js
+Add answers for these tasks.
+Variables
+Task: Create variables for your own name, age, city, and course.
+________________________________________
+Array
+Create an array of 5 fruits.
+Tasks:
+Print all fruits
+Print first fruit
+Print last fruit
+Add one new fruit using push()
+________________________________________
+Object
+Create a student object.
+let student = {
+  name: "Ali",
+  age: 18,
+  course: "MERN Stack",
+  city: "Kasur"
+};
+Tasks:
+Print student name
+Print student city
+Update age
+Add new property: email
+________________________________________
+Loops
+Use loops to print:
+Numbers from 1 to 10
+Even numbers from 1 to 20
+All fruits from your fruits array
+________________________________________
+Bonus Assignment
+Create an array of 3 student objects:
+let students = [
+  { name: "Ali", age: 18, marks: 80 },
+  { name: "Sara", age: 19, marks: 90 },
+  { name: "Ahmed", age: 17, marks: 70 }
+];
+Tasks:
+Print each student name
+Print students who have marks greater than 75
+Calculate average marks
+
+Part 1: Student Management System (Core)
+Create an array of student objects. Each student must have:
+- name
+- age
+- course
+- marks (array of numbers)
+- city
+
+Example structure:
+let students = [
+  {
+    name: "Ali",
+    age: 18,
+    course: "MERN",
+    marks: [80, 75, 90],
+    city: "Kasur"
+  }
+];
+Tasks:
+1. Add at least 5 students.
+2. Print all student names using loop.
+3. Calculate total marks of each student.
+4. Calculate average marks of each student.
+5. Find student with highest average marks.
+
+Part 2: Filtering & Logic
+Tasks:
+1. Print students with average marks greater than 80.
+2. Print students from a specific city (e.g., Kasur).
+3. Count how many students passed (average > 50).
+4. Count how many students failed.
+
+Part 3: Array & Object Operations
+Tasks:
+1. Add a new student using push().
+2. Remove a student using pop() or splice().
+3. Update a student's course.
+4. Add new property: email to all students.
+
+Part 4: Loop Practice
+Tasks:
+1. Use for loop to print all students.
+2. Use for...of loop for marks calculation.
+3. Use forEach to display formatted output:
+   Example: "Ali (MERN) - Avg: 82"
+
+Submission Instructions
+1. Upload your code to GitHub.
+2. Repository name: assignment-2-js-fundamentals
+3. Submit GitHub link.
+
