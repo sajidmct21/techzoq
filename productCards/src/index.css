@@ -1,0 +1,19 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+.flex{
+  display: flex;margin-left: 10px;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  
+}
+.card{
+  width: 24%;
+  border: 1px solid black;
+}
+.pic{
+  width: 100%;
+}
+
